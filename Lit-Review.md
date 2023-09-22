@@ -3,3 +3,4 @@
 [Article 2](https://www.jstor.org/stable/pdf/resrep28515.pdf)
 
 # Sawyer's Articles
+[Article 3_International Trade and US Relations with China] (https://academic.oup.com/fpa/article/7/3/217/1790307)
