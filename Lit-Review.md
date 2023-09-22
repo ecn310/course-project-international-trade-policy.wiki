@@ -5,6 +5,6 @@
 # Sawyer's Articles
 [Article 3 International Trade and US Relations with China](https://academic.oup.com/fpa/article/7/3/217/1790307)
 
-#Logan's Articles
+# Logan's Articles
 [Article 1_International Trade and Fiscal Policy among different nations](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4161302)
 
