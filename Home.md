@@ -1,3 +1,4 @@
 Welcome to the course-project-international-trade-policy wiki!
-##Team Contract##
-Team contract was completed on 9/20.
+## Team Contract
+[Team Contract](https://github.com/ecn310/course-project-international-trade-policy/blob/main/InternationalTradePolicy_Contract.md)
+was completed on 9/20.
