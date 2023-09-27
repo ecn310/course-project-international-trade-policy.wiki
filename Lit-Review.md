@@ -31,7 +31,7 @@ Fordham and Kleinberg propose the question, “Should we really expect trade to 
 
 With individual attitudes in mind the authors look at previous data samples that show a trend of support for free trade, however only using insight form these works to examine if the factors that led individuals supporting for free trade also could push individuals attitudes in policies that would “influence trade relationships more indirectly.”?
 
-* Hypothesis: Americans with more money and education will most likely not perceive China as a threat as they will not be being effected economically yet. Meanwhile American who are more labor focused for employment and are less educated will be more concerned with China as a threat. 
+* Hypothesis: Americans with more money and education will most likely not perceive China as a threat as they will not be affected economically yet. Meanwhile Americans who are more labor focused for employment and are less educated will be more concerned with China as a threat. 
 
 * Theory: Stapler-Samuelson theorem says American who have more education and economic mean should see their income increase due to trade, meanwhile Americans with lesser capitals should see a decline. 
 
