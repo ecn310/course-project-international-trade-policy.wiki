@@ -39,6 +39,8 @@ The main question here in terms of Stopper-Samuelson theorem is if “economic s
 
 Although about China and US trade, this is still valued information on how people think of international trade especially with a trading partner a important as China to the US.
 
+[Article 2] Trade-Policy Dynamics: Evidence from 60 Years of U.S.-China Trade*
+
 
 # Logan's Articles
 [Article 1_Devaluation and the J-Curve: Some Evidence from LDCS](https://www.jstor.org/stable/1925980)
