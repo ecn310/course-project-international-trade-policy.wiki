@@ -24,7 +24,7 @@ Linked here are the key takeaways and the notes from
 
 Fordham, Benjamin O., and Katja B. Kleinberg. “International Trade and US Relations with China.” Foreign Policy Analysis 7, no. 3 (2011): 217–36. https://doi.org/10.1111/j.1743-8594.2011.00135.x.  
 
-International Trade and US Relations with China by Benjamin O. Fordham and Katja B. Kleinberg in 2011, is a journal article that looks at the US relationship with and what that means as a trade partner. Through this article they navigate if the US citizens view China as a friendly rival or foe. If there exponentially growing economy will surpass our behenic of economies and what that means for our foreign policy with them.
+International Trade and US Relations with China by Benjamin O. Fordham and Katja B. Kleinberg in 2011, is a journal article that looks at the US relationship with China and what that means as a trade partner. Through this article they navigate if the US citizens view China as a friendly rival or foe. If there exponentially growing economy will surpass our behenic of economies and what that means for our foreign policy with them.
 
 Fordham and Kleinberg propose the question, “Should we really expect trade to diminish potential tensions between the United States and China?” which they answer by focusing on the impact of trade on individual attitudes and a liberal argument. 
 * The liberal argument: “if the opportunity cost of commerce interrupted by conflict matters, its effects should be apparent in the attitudes of those most directly affected by it.” 
