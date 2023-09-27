@@ -39,5 +39,16 @@ The main question here in terms of Stopper-Samuelson theorem is if “economic s
 
 
 # Logan's Articles
-[Article 1_International Trade and Fiscal Policy among different nations](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4161302)
+[Article 1_Devaluation and the J-Curve: Some Evidence from LDCS](https://www.jstor.org/stable/1925980)
+
+Author: Mohsen Bahmani-Oskooee, Source: The Review of Economics and Statistics, Aug. 1985, Vol. 67, No. 3 (Aug. 1985),
+pp. 500-504
+
+Devaluation and the J-Curve explores how trade plays a role in the severe devaluation of national currency as a means to improve trade balance. However, devaluing currency doesn't always balance trade deficits, and sometimes, trade deficits worsen with a devalued currency. This is known as the J-Curve phenomenon. Furthermore, this doesn't only affect less developed countries. In 1971, the U.S. dollar was devalued and in 1972 there was a large trade deficit.
+
+Author Bahamu-Oskooee hypothesizes that devaluing the currency, accounting for all variables including exchange rate, elasticities, price level, income, and domestic output, the devaluing currency won't help alleviate the trade deficit but can help with other debts, but can also provide negative short-term effects.
+
+*Hypothesis: Countries with a higher rate of devaluation will have much worse trade balances. Additionally, an increase in income for a country with a poor trade balance could be a detriment, given imports will rise.
+
+*Devaluation may not cause the trade deficit to fail, however, there is another question pertaining to how the short-term flows of goods respond to a change in the exchange rate. Finally, the J-curve may just have a boomerang effect, where it eventually allows the market to return to positive strength.
 
