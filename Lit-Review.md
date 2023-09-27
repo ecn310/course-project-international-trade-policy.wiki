@@ -29,13 +29,15 @@ International Trade and US Relations with China by Benjamin O. Fordham and Katja
 Fordham and Kleinberg propose the question, “Should we really expect trade to diminish potential tensions between the United States and China?” which they answer by focusing on the impact of trade on individual attitudes and a liberal argument. 
 * The liberal argument: “if the opportunity cost of commerce interrupted by conflict matters, its effects should be apparent in the attitudes of those most directly affected by it.” 
 
-With individual attitudes in mind the authors look at previous data samples that show a trend of support for free trade, however only using insight form these works to examine if the factors that led individuals supporting for free trade also could push individuals attitudes in policies that would “influence trade relationships more indirectly.”?
+With individual attitudes in mind the authors look at previous data samples that show a trend of support for free trade, however only using insight form these works to examine if the factors that led individuals supporting for free trade also could push individuals' attitudes in policies that would “influence trade relationships more indirectly.”?
 
 * Hypothesis: Americans with more money and education will most likely not perceive China as a threat as they will not be affected economically yet. Meanwhile Americans who are more labor focused for employment and are less educated will be more concerned with China as a threat. 
 
 * Theory: Stapler-Samuelson theorem says American who have more education and economic mean should see their income increase due to trade, meanwhile Americans with lesser capitals should see a decline. 
 
 The main question here in terms of Stopper-Samuelson theorem is if “economic stakes it identifies also help explain threat perception”?
+
+Although about China and US trade, this is still valued information on how people think of international trade especially with a trading partner a important as China to the US.
 
 
 # Logan's Articles
