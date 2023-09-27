@@ -1,6 +1,21 @@
 # Arya's Articles
 [Article 1] The EU, the US, and trade policy: competitive interdependence in the management of globalization (https://www.tandfonline.com/doi/full/10.1080/13501761003662016)
+
+Hypothesis: The EU and the United States, while engaged in competitive interactions within the global economic landscape, are also interdependently reliant on each other's markets, technologies, and investments, creating a dynamic and paradoxical trade relationship.
+
+Sbragia's article delves into the intricate dynamics of trade relations between the European Union (EU) and the United States, emphasizing the concept of "competitive interdependence." She argues that while the EU and the U.S. are often competitors in the global economic landscape, they are also mutually reliant on each other's markets, technologies, and investments.
+
+Sbragia, Alberta.. “The EU, the US, and trade policy: competitive interdependence in the management of globalization.” Journal of European Public Policy 17 (2010): 368 - 382.
+
 [Article 2] EU Trade Policy amid the China-US Clash (https://www.jstor.org/stable/pdf/resrep28515.pdf)
+"GonzáLez, Anabel, and Nicolas VéRon. Caught in the Cross-Fire?" Jstor, 27 Sept. 2019, Www.Jstor.Org/Stable/Resrep28515.".
+
+Hypothesis: In the context of escalating trade tensions between the United States and China, the European Union (EU) has strategically positioned itself as a normative power committed to preserving a rules-based international trading system. The EU's trade policy seeks to balance its economic interests, normative values, and strategic geopolitical considerations while effectively engaging with both the United States and China.
+
+This inferred hypothesis reflects the central theme of the paper, which emphasizes the EU's commitment to a rules-based order, its strategic approach to managing trade relationships, and the complexities it faces in navigating the U.S.-China trade conflict. The hypothesis suggests that the EU's trade policy is designed to strike a delicate balance between various factors, ultimately aiming to strengthen its position in global trade governance.
+
+González and Véron's paper provides a thorough analysis of the EU's trade policy in the face of the U.S.-China trade conflict. It offers valuable insights into the EU's strategic approach, its commitment to a rules-based order, and the challenges it confronts. The policy recommendations presented contribute to discussions on strengthening the EU's role in global trade governance.
+
 Linked here are the key takeaways and the notes from
 [Arya's Lit Review](https://docs.google.com/document/d/1vpvdIODU2dJEr0zfcFxKrELWEtd28nbrfV_VeS8C4BY/edit?usp=sharing)
 
