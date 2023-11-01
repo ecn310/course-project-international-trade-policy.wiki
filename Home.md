@@ -1,14 +1,14 @@
 Welcome to the course-project-international-trade-policy wiki!
-### Team Contract
+## Team Contract
 [Team Contract](https://github.com/ecn310/course-project-international-trade-policy/blob/main/InternationalTradePolicy_Contract.md)
 was completed on 9/20.
-### Daily Log:
+## Daily Log:
 [Daily Logs](https://github.com/ecn310/course-project-international-trade-policy/issues/4)
-### Literature Review
+## Literature Review
 [Conglomerate of literature reviews](https://github.com/ecn310/course-project-international-trade-policy/issues/3) was completed on 10/11.
-### Data
+## Data
 [OneDrive Folder of Data](https://sumailsyr-my.sharepoint.com/:f:/r/personal/arajesh_syr_edu/Documents/ECN%20310%20Int%20Trade%20Policy?csf=1&web=1&e=0gCy6w) collected from Dr. Khan and Eurostat on 10/20.
-### Causal Diagrams
+## Causal Diagrams
 [Mermaid Diagrams](https://github.com/ecn310/exercises/discussions/7#discussioncomment-7256137) on [this paper](https://www.intereconomics.eu/contents/year/2018/number/5/article/the-eu-response-to-us-trade-tariffs.html) on 10/4
 ## Hypothesis: Documentation
 [Documentation](https://github.com/ecn310/exercises/discussions/11#discussioncomment-7319234) completed on 11/01
