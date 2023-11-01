@@ -9,4 +9,4 @@ was completed on 9/20.
 ### Causal Diagrams
 [Mermaid Diagrams](https://github.com/ecn310/exercises/discussions/7#discussioncomment-7256137) on [this paper](https://www.intereconomics.eu/contents/year/2018/number/5/article/the-eu-response-to-us-trade-tariffs.html) on 10/4
 ## Hypothesis: Documentation
-[Documentation](https://github.com/ecn310/exercises/discussions/11#discussioncomment-7319234)
+[Documentation](https://github.com/ecn310/exercises/discussions/11#discussioncomment-7319234) completed on 11/01
