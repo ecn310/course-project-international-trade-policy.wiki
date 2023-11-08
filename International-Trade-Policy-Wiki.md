@@ -12,3 +12,6 @@ was completed on 9/20.
 [Mermaid Diagrams](https://github.com/ecn310/exercises/discussions/7#discussioncomment-7256137) on [this paper](https://www.intereconomics.eu/contents/year/2018/number/5/article/the-eu-response-to-us-trade-tariffs.html) on 10/4
 ## Hypothesis
 [Documentation](https://github.com/ecn310/exercises/discussions/11#discussioncomment-7319234) completed on 11/01
+
+## Sawyer Descriptive Statistics 
+https://github.com/ecn310/exercises/discussions/13#discussioncomment-7514988
