@@ -11,7 +11,10 @@ This data shows the trade performance of the European Union (EU27) in the year 2
 * **Exports, Imports, and Trade Balance in Million Euros:**
 * Sheets 33 to 48 offer detailed information on exports, imports, and trade balance in million Euros for different product categories.
 
-Source: Chad P. Bown. 2023. US-China Trade War Tariffs: An Up-to-Date Chart Available at [https://www.piie.com/research/piie-charts/us-china-trade-war-tariffs-date-chart[us](https://www.piie.com/research/piie-charts/us-china-trade-war-tariffs-date-chart%5Bus) china trade tariffs]( https://www.piie.com/research/piie-charts/us-china-trade-war-tariffs-date-chart) Panel A This table offers a comprehensive chronological overview of tariff actions pertaining to the intricate trade dynamics between the United States and China from January 2018 to April 2023. It meticulously delineates tariff specifications across categories, encompassing Chinese tariffs on Rest of the World (ROW) exports, Chinese tariffs on US exports, US tariffs on Chinese exports, and US tariffs on ROW exports. The concluding column delineates key milestones, namely the phases of the trade war and the subsequent phase-one agreement.
+# US-China Trade War Tariffs: An Up-to-Date Chart 
+Available at [https://www.piie.com/research/piie-charts/us-china-trade-war-tariffs-date-chart[us](https://www.piie.com/research/piie-charts/us-china-trade-war-tariffs-date-chart%5Bus) china trade tariffs]( https://www.piie.com/research/piie-charts/us-china-trade-war-tariffs-date-chart) 
+
+Panel A This table offers a comprehensive chronological overview of tariff actions pertaining to the intricate trade dynamics between the United States and China from January 2018 to April 2023. It meticulously delineates tariff specifications across categories, encompassing Chinese tariffs on Rest of the World (ROW) exports, Chinese tariffs on US exports, US tariffs on Chinese exports, and US tariffs on ROW exports. The concluding column delineates key milestones, namely the phases of the trade war and the subsequent phase-one agreement.
 
 Tariff Dynamics Over Time:
 
