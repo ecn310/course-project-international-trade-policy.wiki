@@ -17,6 +17,6 @@
 | Finalize data section | Dec. 9  | | | |
 | Finalize analysis section | Dec. 8  | | | |
 | Present in class for feedback | Dec. 8  | | | |
-| Finalize hypothesis/theory section | Dec. 7  | | | |
-| Finalize lit review and references | Dec. 6  | | | |
-| Complete analysis | Dec. 5  | | | all figures/tables need to be done |
+| Finalize hypothesis/theory section | Dec. 7  |Sawyer McFarland | | |
+| Finalize lit review and references | Dec. 2  |Sawyer McFarland | | |
+| Complete analysis | Dec. 5  |Logan Folk |Arya R | all figures/tables need to be done |
