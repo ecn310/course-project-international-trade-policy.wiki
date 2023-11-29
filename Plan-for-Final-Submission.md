@@ -1,11 +1,11 @@
 | Task | Target Date | Completed Date | Assignee | Notes |
 |---|---|---|---|---|
-| Submit whole package | Dec. 18 |   | Person A | Still need to decide where to host documentation |
-| Final proofread of report | Dec. 17 | | Person B | Will use grammarly (or the writing center) |
-| Final proofread of documentation | Dec. 17 | | Person B | Will use grammarly (or the writing center) |
-| Final documentation testing by outsider | Dec. 16 | |Person C  | |
-| Edit report | Dec. 16 | | | |
-| Preliminary documentation testing by outsider | Dec 14 | |  | |
+| Submit whole package | Dec. 18 |   | Arya R | Still need to decide where to host documentation |
+| Final proofread of report | Dec. 17 | | Sawyer, Arya, Logan | Will use grammarly (or the writing center) |
+| Final proofread of documentation | Dec. 17 | | Sawyer, Arya, Logan| Will use grammarly and writing center |
+| Final documentation testing by outsider | Dec. 16 | ||Need to find out who Professor Assigns us|
+| Edit report | Dec. 15 |Logan Faulk | | |
+| Preliminary documentation testing by outsider | Dec 14 | |  |Need to find out who Professor Assigns us |
 | Documentation testing by insider | Dec. 13 | |Logan Faulk | |
 | Revise report | Dec. 13 | |Sawyer McFarland | |
 | Finalize documentation for testing | Dec. 13 | |Logan Faulk | |
