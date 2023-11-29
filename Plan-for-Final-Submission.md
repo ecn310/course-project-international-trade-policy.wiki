@@ -7,11 +7,11 @@
 | Edit report | Dec. 16 | | | |
 | Preliminary documentation testing by outsider | Dec. 15 | | Person C will ask their roomate | |
 | Documentation testing by insider | Dec. 14 | | | |
-| Revise report | Dec. 14 | | | |
-| Finalize documentation for testing | Dec. 13 | | | |
+| Revise report | Dec. 14 | |Sawyer McFarland | |
+| Finalize documentation for testing | Dec. 13 | |Logan Folk | |
 | Revise documentation | Dec. 12 | |Logan, Sawyer, Arya | |
-| First draft of report | Dec. 11 | | | |
-| Execute documentation plan  | Dec. 11 | | | |
+| First draft of report | Dec. 11 | |Sawyer, Arya, Logan | |
+| Execute documentation plan  | Dec. 11 | |Arya R | |
 | Finalize abstract / intro | Dec. 9  | |Sawyer McFarland | |
 | Finalize discussion / conclusion | Dec. 9  | |Arya R | |
 | Finalize data section | Dec. 7  | |Arya R | |
