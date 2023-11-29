@@ -5,9 +5,9 @@
 | Final proofread of documentation | Dec. 17 | | Person B | Will use grammarly (or the writing center) |
 | Final documentation testing by outsider | Dec. 16 | |Person C  | |
 | Edit report | Dec. 16 | | | |
-| Preliminary documentation testing by outsider | Dec. 15 | | Person C will ask their roomate | |
-| Documentation testing by insider | Dec. 14 | |Logan Faulk | |
-| Revise report | Dec. 14 | |Sawyer McFarland | |
+| Preliminary documentation testing by outsider | Dec 14 | |  | |
+| Documentation testing by insider | Dec. 13 | |Logan Faulk | |
+| Revise report | Dec. 13 | |Sawyer McFarland | |
 | Finalize documentation for testing | Dec. 13 | |Logan Faulk | |
 | Revise documentation | Dec. 12 | |Logan, Sawyer, Arya | |
 | First draft of report | Dec. 11 | |Sawyer, Arya, Logan | |
