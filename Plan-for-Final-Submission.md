@@ -9,7 +9,7 @@
 | Documentation testing by insider | Dec. 14 | | | |
 | Revise report | Dec. 14 | | | |
 | Finalize documentation for testing | Dec. 13 | | | |
-| Revise documentation | Dec. 12 | | | |
+| Revise documentation | Dec. 12 | |Logan, Sawyer, Arya | |
 | First draft of report | Dec. 11 | | | |
 | Execute documentation plan  | Dec. 11 | | | |
 | Finalize abstract / intro | Dec. 9  | |Sawyer McFarland | |
