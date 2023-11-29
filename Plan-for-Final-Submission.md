@@ -14,7 +14,7 @@
 | Execute documentation plan  | Dec. 11 | | | |
 | Finalize abstract / intro | Dec. 9  | |Sawyer McFarland | |
 | Finalize discussion / conclusion | Dec. 9  | |Arya R | |
-| Finalize data section | Dec. 7  | Arya R || |
+| Finalize data section | Dec. 7  | |Arya R | |
 | Finalize analysis section | Dec. 7  | |Logan Faulk | |
 | Present in class for feedback | Dec. 5  | |Sawyer McFarland | |
 | Finalize hypothesis/theory section | Dec. 2  ||Sawyer McFarland | |
