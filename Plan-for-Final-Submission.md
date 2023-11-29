@@ -19,4 +19,4 @@
 | Present in class for feedback | Dec. 8  | | | |
 | Finalize hypothesis/theory section | Dec. 2  ||Sawyer McFarland | |
 | Finalize lit review and references | Dec. 2  ||Sawyer McFarland | |
-| Complete analysis | Dec. 2  ||Logan Folk, Arya R  | all figures/tables need to be done |
+| Complete analysis | Dec. 2  ||Logan Faulk, Arya R  | all figures/tables need to be done |
