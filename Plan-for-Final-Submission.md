@@ -15,7 +15,7 @@
 | Finalize abstract / intro | Dec. 10  | | | |
 | Finalize discussion / conclusion | Dec. 10  | | | |
 | Finalize data section | Dec. 7  | |Arya R | |
-| Finalize analysis section | Dec. 7  |Logan Folk | | |
+| Finalize analysis section | Dec. 7  | |Logan Folk | |
 | Present in class for feedback | Dec. 5  | |Sawyer McFarland | |
 | Finalize hypothesis/theory section | Dec. 2  ||Sawyer McFarland | |
 | Finalize lit review and references | Dec. 2  ||Sawyer McFarland | |
