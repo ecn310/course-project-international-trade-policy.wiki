@@ -1,3 +1,4 @@
+# International Trade Policy Wiki
 Welcome to the course-project-international-trade-policy wiki!
 ## Team Contract
 [Team Contract](https://github.com/ecn310/course-project-international-trade-policy/blob/main/InternationalTradePolicy_Contract.md)
