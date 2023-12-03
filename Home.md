@@ -15,5 +15,5 @@ was completed on 9/20.
 ## Hypothesis
 [Documentation](https://github.com/ecn310/exercises/discussions/11#discussioncomment-7319234) completed on 11/01
 
-## Sawyer Descriptive Statistics 
-https://github.com/ecn310/exercises/discussions/13#discussioncomment-7514988
+## Plan for Final Project
+[Final Plan Int Trade Policy](https://github.com/ecn310/course-project-international-trade-policy/issues/10)
