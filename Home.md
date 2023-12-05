@@ -17,3 +17,6 @@ was completed on 9/20.
 
 ## Plan for Final Project
 [Final Plan Int Trade Policy](https://github.com/ecn310/course-project-international-trade-policy/issues/10)
+
+## LaTeX 
+[LaTeX Document](https://www.overleaf.com/read/vkndmdyrdhzh#f5c8ca)
