@@ -1,7 +1,7 @@
 
 ## Welcome to the course-project-international-trade-policy wiki!
 
-README.md
+[course-project-international-trade-policy](https://github.com/ecn310/course-project-international-trade-policy/tree/main)
 
 ### Team Contract
 [Team Contract](https://github.com/ecn310/course-project-international-trade-policy/blob/main/InternationalTradePolicy_Contract.md)
